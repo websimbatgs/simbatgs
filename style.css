@@ -1,0 +1,395 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#F7F3E9;
+color:#444;
+line-height:1.8;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:12px 50px;
+background:#3F5E3B;
+box-shadow:0 2px 15px rgba(0,0,0,.10);
+z-index:1000;
+}
+
+.logo-container{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo-img{
+width:45px;
+height:45px;
+border-radius:50%;
+background:white;
+padding:4px;
+object-fit:cover;
+}
+
+.logo-text{
+color:white;
+font-size:18px;
+font-weight:600;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:10px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+padding:10px 18px;
+border-radius:30px;
+transition:.3s;
+font-weight:500;
+}
+
+nav ul li a:hover{
+background:#7BA05B;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+min-height:100vh;
+background:#F7F3E9;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:120px 20px 80px;
+text-align:center;
+}
+
+.hero-content{
+background:rgba(255,255,255,0.85);
+backdrop-filter:blur(5px);
+padding:60px;
+border-radius:40px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.hero h1{
+font-size:58px;
+font-weight:800;
+color:#2F4F2F;
+margin-bottom:15px;
+}
+
+.hero h2{
+font-size:32px;
+color:#5E8B4A;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:10px;
+color:#555;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 35px;
+background:#5E8B4A;
+color:white;
+text-decoration:none;
+border-radius:40px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+background:#3F5E3B;
+transform:translateY(-3px);
+}
+
+/* ==========================
+   SECTION
+========================== */
+
+section{
+padding:100px 10%;
+background:#F7F3E9;
+}
+
+section h2{
+text-align:center;
+font-size:42px;
+margin-bottom:40px;
+color:#3F5E3B;
+}
+
+section h2::after{
+content:'';
+display:block;
+width:90px;
+height:4px;
+background:#7BA05B;
+margin:10px auto;
+border-radius:10px;
+}
+
+/* ==========================
+   PROFIL
+========================== */
+
+.content{
+background:white;
+padding:40px;
+border-radius:25px;
+border-left:8px solid #5E8B4A;
+box-shadow:0 5px 20px rgba(0,0,0,.06);
+}
+
+/* ==========================
+   CARD BENCANA
+========================== */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:25px;
+overflow:hidden;
+border:1px solid #E8E2D4;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+color:#3F5E3B;
+}
+
+.card p{
+padding:0 15px 20px;
+}
+
+/* ==========================
+   EDUKASI
+========================== */
+
+.tips{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+.tip{
+width:350px;
+background:white;
+padding:20px;
+border-left:6px solid #7BA05B;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.05);
+transition:.3s;
+}
+
+.tip:hover{
+transform:translateY(-5px);
+}
+
+/* ==========================
+   TABEL DARURAT
+========================== */
+
+table{
+width:100%;
+background:white;
+border-collapse:collapse;
+overflow:hidden;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+th{
+background:#5E8B4A;
+color:white;
+}
+
+th,td{
+padding:15px;
+border:1px solid #ddd;
+text-align:center;
+}
+
+/* ==========================
+   GALERI
+========================== */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:20px;
+transition:.3s;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+/* ==========================
+   GOOGLE MAPS
+========================== */
+
+.maps-preview{
+    margin-top:20px;
+    background:white;
+    padding:20px;
+    border-radius:25px;
+    border-left:8px solid #7BA05B;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    overflow:hidden;
+}
+
+.maps-title{
+    text-align:center;
+    position:relative;
+    top:-70px;
+    margin-bottom:-50px;
+    z-index:10;
+}
+.maps-button{
+    text-align:center;
+    margin-top:-25px;
+    margin-bottom:20px;
+}
+
+.maps-title a{
+    display:inline-block;
+    padding:14px 35px;
+    background:#3F5E3B;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-size:22px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.maps-title a:hover{
+    background:#5E8B4A;
+    transform:translateY(-3px);
+}
+
+.maps-preview iframe{
+    width:100%;
+    height:450px;
+    border:none;
+    border-radius:20px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+background:#3F5E3B;
+color:white;
+text-align:center;
+padding:40px;
+margin-top:50px;
+}
+
+footer h3{
+margin-bottom:10px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+padding:15px;
+}
+
+nav ul{
+margin-top:10px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero-content{
+padding:35px 25px;
+}
+
+.hero h1{
+font-size:34px;
+}
+
+.hero h2{
+font-size:22px;
+}
+
+.logo-img{
+width:38px;
+height:38px;
+}
+
+.logo-text{
+font-size:15px;
+}
+
+section{
+padding:80px 20px;
+}
+
+.maps-preview iframe{
+height:300px;
+}
+
+}
